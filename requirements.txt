@@ -1,0 +1,10 @@
+numpy
+
+scikitlearn 
+
+uvicorn 
+
+Gunicorn 
+
+joblib 
+
